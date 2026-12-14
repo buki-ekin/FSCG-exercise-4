@@ -1,0 +1,25 @@
+# Small triangulated open tank for testing the custom-scene executable.
+o tank
+v 0 0 0
+v 0.4 0 0
+v 0.4 0.2 0
+v 0 0.2 0
+v 0 0 0.3
+v 0.4 0 0.3
+v 0.4 0.2 0.3
+v 0 0.2 0.3
+# floor
+f 1 2 3
+f 1 3 4
+# y-min wall
+f 1 5 6
+f 1 6 2
+# x-max wall
+f 2 6 7
+f 2 7 3
+# y-max wall
+f 3 7 8
+f 3 8 4
+# x-min wall
+f 4 8 5
+f 4 5 1

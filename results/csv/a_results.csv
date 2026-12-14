@@ -1,0 +1,2 @@
+assignment,solver,particle_radius,pbf_iterations,particles,steps,simulated_seconds,runtime_seconds,min_dt,mean_dt,max_dt,mean_constraint_error,rms_constraint_error,max_constraint_error,density_std_over_rest,max_speed,kinetic_energy,com_height,extent_x,extent_y,extent_z,finite
+a,PBF,0.005,5,18750,501,0.5,105.9407885,0.0007462947012,0.000998003992,0.001,0.0001355560404,0.0003613397889,0.01471227745,0.08188223401,5.512749262,11.5086776,0.08808373775,0.7873451748,0.29,0.5813005472,1
